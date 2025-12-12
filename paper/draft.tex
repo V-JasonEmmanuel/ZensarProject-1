@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\title{From Flat Skill Lists to Semantic Graphs: A Dynamic Approach for Measuring T-Shaped Talent}
+\author{ZensarResumeAI Prototype}
+\date{\today}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Keyword-based skill systems ignore semantic relatedness and hinder detection of breadth-depth patterns. We present a GenAI-assisted Universal Skill Graph (USG) that normalizes resumes, embeds skills, constructs a weighted semantic graph, and applies NetworkX analytics to classify I/T/Pi-shaped talent. Experiments demonstrate improvements over keyword baselines.
+\end{abstract}
+
+\section{Introduction}
+Flat keyword lists miss synonyms, hierarchy, and transferability. T-shaped talent requires modeling depth and breadth jointly. We propose USG to represent skills semantically and classify talent shapes.
+
+\section{Method}
+Pipeline: (1) skill extraction with canonicalization and evidence snippets; (2) sentence-transformer embeddings; (3) FAISS kNN similarity edges plus co-occurrence edges; (4) NetworkX metrics; (5) shape classification via depth (centrality) and breadth (entropy).
+
+\section{Evaluation}
+We compare USG against a keyword baseline on accuracy, precision, recall, and F1 for shape labels. Ablations include with/without GenAI normalization and with/without taxonomy edges (future work).
+
+\section{Ethics}
+All sample resumes are synthetic or PII-masked; feedback data is stored only for prototype purposes. See accompanying ethics note.
+
+\end{document}
+

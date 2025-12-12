@@ -1,0 +1,3 @@
+Jane Doe
+Data Scientist with 6 years of experience building NLP systems for customer analytics. Strong in Python, pandas, numpy, scikit learn, and NetworkX for graph features. Built FastAPI microservices containerized with Docker on AWS. Collaborated with frontend using React and TypeScript for internal tools. Interested in MLOps and data engineering best practices.
+

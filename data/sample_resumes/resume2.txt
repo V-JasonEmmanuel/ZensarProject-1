@@ -1,0 +1,3 @@
+John Smith
+Cloud Engineer experienced with AWS, Azure, Kubernetes, Docker, and SQL. Built data pipelines and ETL with Python and pandas. Familiar with GraphQL APIs and React dashboards. Seeking to deepen machine learning skills and MLOps practices.
+

@@ -1,0 +1,25 @@
+{
+  "skills": [
+    "python",
+    "pandas",
+    "numpy",
+    "scikit learn",
+    "fastapi",
+    "react",
+    "typescript",
+    "networkx",
+    "faiss",
+    "matplotlib",
+    "aws",
+    "azure",
+    "docker",
+    "kubernetes",
+    "sql",
+    "graphql",
+    "nlp",
+    "computer vision",
+    "data engineering",
+    "mlops"
+  ]
+}
+
